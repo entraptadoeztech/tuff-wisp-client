@@ -1,2 +1,3 @@
 # tuff-wisp-client
-Wispcraft inside of Tuff Client
+
+**Moved to [this repo](https://github.com/The-Space-Outlaws/tuff-wisp-client)**
